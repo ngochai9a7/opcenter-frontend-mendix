@@ -1,0 +1,116 @@
+/* ==========================================================================
+   Header Bar
+
+   Default settings for Container / Labels / Values
+========================================================================== */
+.exfn-headerBar-column-container {
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    > div.mx-layoutgrid {
+        flex: 1;
+    }
+}
+
+@mixin exfn-headerBar-value {
+    color: $exfn-headerBar-value-color;
+    font-size: $exfn-headerBar-value-font-size;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    margin-bottom: 0px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.exfn-headerBar-value {
+    @include exfn-headerBar-value;
+}
+
+a.exfn-headerBar-value {
+    @include exfn-headerBar-value;
+    color: $exfn-headerBar-link-value-color;
+    padding: 0;
+}
+
+.exfn-headerBar-label {
+    color: $exfn-headerBar-label-color;
+    text-decoration: none;
+    font-family: 'Segoe UI Semibold',Arial;
+    font-size: $exfn-headerBar-label-font-size;
+    font-style: normal;
+    font-weight: $exfn-headerBar-value-font-weight;
+    height: 100%;
+    margin-bottom: 0px !important;
+}
+
+.exfn-headerBar-container {
+    height: $exfn-headerBar-container-height;
+    max-height: 96px;
+    background: $exfn-headerBar-background-color;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 8px;
+    padding-bottom: 0px;
+    border-bottom: 3px solid $exfn-headerBar-container-shadow-color;
+    //box-shadow: 0px 3px 6px rgba(0, 0, 0, .3);
+
+    .labels {
+        margin-left: 4px;
+        margin-right: 90px;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        height: 100%;
+    }
+    
+    .buttons {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        margin-right: 4px;
+        margin-top: 2px;
+
+        > a {
+            width: 86px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 2px;
+            border: 1px solid #D2D2D2;
+            background-color: white;
+
+            > img {
+                width: 36px;
+                height: 36px;
+            }
+        }
+
+        > a.active {
+            border: 1px solid #3296B9;
+            background-color: #3296B9;
+        }
+    }    
+}
+
+.exfn-headerBar-layout {
+    height: 100%;
+    padding-left: 0px;
+    padding-right: 0px;
+
+    .exfn-headerBar-layout > div.row {
+        margin-left: 0px;
+        margin-right: 0px;
+      }
+
+    .exfn-headerBar-layout > div.row > div.col {
+        padding-left: 0px;
+        padding-right: 0px;
+      }
+}

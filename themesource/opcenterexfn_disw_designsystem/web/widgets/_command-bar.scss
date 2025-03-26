@@ -1,0 +1,107 @@
+@import '../../../../theme/web/custom-variables';
+.exfn-commandBar {
+        display: block;
+        height: 100%;
+        background-color: #fff;
+        padding: 0 5px;
+        box-shadow: -1px 5px 6px -2px rgb(0 0 0 / 30%);
+        border-top: 1px solid #dcdcdc;
+        border-bottom: 1px solid #dcdcdc;
+        margin: 6px 0;
+}
+
+.exfn-data-grid .exfn-commandBar {
+    height: 45px;
+}
+
+// .vertical-command-bar-gallery{
+//     position: absolute;
+
+// &, > div {
+//         height: 100%;
+//     }
+//     right: 0px;
+//     .vertical-command-bar {
+//         width: 54px;
+//         height: 100%;
+//         padding-top: 8px;
+//     }
+// }
+// .vertical-command-bar {
+//     background-color: #f0f0f0;
+//     border-color: #dcdcdc;
+//     color: #464646;
+// }
+.exfn-commandBar {
+    .cmdBar-btn, .command {
+        height: 43px;
+        display: flex;
+        align-items: center;
+        float: left;
+    }
+}
+.vertical-command-bar .command {
+    text-align: center;
+}
+
+.exfn-commandBar,
+.vertical-command-bar {
+    .cmdBar-btn, .command { 
+        padding: 0 4px;
+        cursor: pointer;
+        .btn{
+            border: none;
+        }
+        span {
+            font-size: 14px;
+            line-height: 14px;
+            display: block;
+            text-wrap: wrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            width: 48px;
+        }
+        img {
+            height: 24px;
+            width: 24px;
+        }
+        .mx-link {
+            padding: 9px 6px;
+        }
+        .selection-helper-checkbox {
+            margin: 12.5px 0 0 0;
+        }
+    }
+    .cmdBar-btn:hover, .command:hover {
+        background-color: #daecf0;
+    } 
+}
+
+/* Vertical Command Bar */
+// .vertical-command-bar .command {
+//     text-align: center;     
+//     height: 56px;
+//     padding-top: 4px;
+//     padding-bottom: 4px;
+//     a {
+//         padding-bottom: 0;
+//         padding-top: 1px;
+//     }
+//     img {
+//         height: 24px; 
+//         width: 24px;
+//     }
+//     span {
+//         font-size: 12px;
+//     }
+// }
+
+    // /* Document Command Bar */
+    // .command-bar {
+    // margin-bottom: 6px;
+
+    // .command-bar-section {
+    //     display: flex;
+    //     flex-direction: row;
+    // }
+//}

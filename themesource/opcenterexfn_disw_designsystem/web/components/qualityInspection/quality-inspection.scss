@@ -1,0 +1,104 @@
+@import '../../../../../theme/web/custom-variables';
+
+.warningTriangleContainer{
+     display: inline-grid;
+    
+    img{
+        width: 18px;
+        height: 18px;
+        margin-left: 10px;
+    }
+}
+
+.exds-specification-accordion 
+    .accordion-area 
+        .accordion-area-header {
+            padding-right: 0px;
+            .mx-layoutgrid{
+                padding-right: 0px;
+                .row{
+                    align-items: center;
+                    .mx-dataview-content{
+                        display: flex;
+                        flex-wrap: wrap;
+                    }
+                    a{
+                        padding-left: 0px;
+                        img{
+                            height: 24px;
+                            width: 24px;  
+                        }
+                    }
+                }
+            }
+        }
+
+.attributive-value-container {
+    padding: 0;
+}
+
+.failures-container {
+    .widget-gallery .widget-gallery-items {
+        grid-gap: 4px;
+        grid-template-columns: repeat(auto-fill, 150px);
+        .widget-gallery-item > div {
+            padding: 0;
+        }
+        .row {
+            margin: 0;
+        }
+        &.infinite-loading {
+            overflow: hidden;
+        }
+    }
+    &.attributive-container, 
+    &.variable-container {
+        padding: 0;
+        .row {
+            margin: 0;
+        }
+        /*img {
+            width: 24px;
+            height: 24px;
+            margin-left: 4px;
+            margin-right: 4px;
+            margin-top: 3px;
+            display: inline-block;
+            filter: invert(16%) sepia(69%) saturate(3982%) hue-rotate(183deg) brightness(97%) contrast(101%);
+        }*/
+    }
+}
+
+.switchContainer-overlay {
+    
+    &.light-gray {
+        display: block;
+        opacity: 0.4;
+        color: #CDCDCD;
+        pointer-events: none;
+        cursor: not-allowed;
+    }    
+}
+
+.widget-switch .widget-switch-btn-wrapper .widget-switch-btn.right {
+    background-color: #fff;
+    left: 30px;
+    transition: background-color .4s,left .2s;
+}
+
+.widget-switch .widget-switch-btn-wrapper .widget-switch-btn {
+    height: 15px;
+    width: 15px;
+    margin-top: 2px;
+    margin-left: 1px;
+}
+
+
+.widget-switch .widget-switch-btn-wrapper {
+    height: 20px;
+    background-color:#3c464b
+}
+
+.widget-switch .widget-switch-btn-wrapper.checked {
+    box-shadow: inset 0 0 0 16px #66c8de;
+}

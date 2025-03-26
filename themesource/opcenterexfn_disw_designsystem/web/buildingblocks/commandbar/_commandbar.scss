@@ -1,0 +1,51 @@
+@import '../../../../../theme/web/custom-variables';
+
+.vertical-command-bar-gallery{
+    position: absolute;
+
+&, > div {
+        height: 100%;
+    }
+    right: 0px;
+    .vertical-command-bar {
+        width: 54px;
+        height: 100%;
+        padding-top: 8px;
+    }
+}
+.vertical-command-bar {
+    background-color: #f0f0f0;
+    border-color: #dcdcdc;
+    color: #464646;
+}
+
+ 
+
+/* Vertical Command Bar */
+.exds-verticalCommandBar-icon-container {
+    text-align: center;     
+    height: 56px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    a {
+        padding-bottom: 0;
+        padding-top: 1px;
+    }
+    img {
+        height: 24px; 
+        width: 24px;
+    }
+    span {
+        font-size: 12px;
+    }
+}
+
+    /* Document Command Bar */
+    .command-bar {
+    margin-bottom: 6px;
+
+    .command-bar-section {
+        display: flex;
+        flex-direction: row;
+    }
+}

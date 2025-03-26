@@ -1,0 +1,261 @@
+@import "../_common.scss";
+@import '../../../../theme/web/custom-variables';
+
+/* Inputs */
+
+input:focus, input:active {
+    border: 2px solid $exfn-input-focus-border-color !important;
+}
+input:hover {
+    border: 2px solid $exfn-select-input-hover-border-color !important;
+}
+
+/* Dropdown */
+
+.dropdown-triggerer-wrapper {
+    height: 32px;
+    border: 1px solid $exfn-select-input-hover-border-color !important;
+
+    .btn-sort {
+        padding: 4px !important;
+    }
+}
+
+input.dropdown-triggerer {
+    height: 30px;
+}
+
+input.dropdown-triggerer:focus, input.dropdown-triggerer:active {
+    border: 2px solid $exfn-input-focus-border-color !important;
+    border-radius: 2px !important;
+}
+
+input.dropdown-triggerer:hover {
+    border: 2px solid $exfn-select-input-hover-border-color !important;
+    border-radius: 2px !important;
+}
+
+ul.dropdown-list {
+    border-radius: unset !important;
+
+    > li.filter-selected {
+        background: $exfn-tile-hover-background-color 0% 0% no-repeat padding-box !important;
+        color: inherit !important;
+    }
+}
+
+@font-face {
+    font-family: "exfn-dropdown-sort";
+    src: url("./fonts/exfn-dropdown-sort.eot?46260688");
+    src: url("./fonts/exfn-dropdown-sort.eot?46260688#iefix") format("embedded-opentype"),
+        url("./fonts/exfn-dropdown-sort.woff2?46260688") format("woff2"),
+        url("./fonts/exfn-dropdown-sort.woff?46260688") format("woff"),
+        url("./fonts/exfn-dropdown-sort.ttf?46260688") format("truetype"),
+        url("./fonts/exfn-dropdown-sort.svg?46260688#dropdown-sort") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+.dropdown-triggerer-wrapper {
+    .btn-sort {
+        font-family: "exfn-dropdown-sort"; 
+        &.icon-asc:before {
+            content: "\e900";
+        }
+        &.icon-desc:before {
+            content: "\e901";
+        }
+    }
+}
+
+.form-control:focus, input:focus, input.dropdown-triggerer:focus {
+    border-width: 2px;
+    border-color: $exfn-input-focus-border-color !important;
+}
+
+.form-control:hover:not(:focus):not(:active), 
+input:hover:not(:focus):not(:active),
+input.dropdown-triggerer:not(:focus):not(:active) {
+    border-width: 2px;
+    border-color: $exfn-input-hover-border-color !important;
+}
+
+/* CHECKBOX and RADIO */
+.mx-checkbox input[type=checkbox] {
+    border: 1px solid #828282 !important;
+}
+
+.mx-checkbox input[type=checkbox]:checked {
+    background: unset !important;
+    border: 1px solid #0F789B !important;
+}
+
+.mx-checkbox input[type=checkbox][disabled]:checked:before {
+    color: #005f87 !important;
+}
+
+.mx-checkbox.CheckboxRadioButton {
+
+    input[type="checkbox"] {
+        content: "";
+        border-radius: 1000px;
+        margin-left: 0px;
+    }
+
+    input[type=checkbox]:checked:before {
+        content: "\2B24";//Unicode character Black Large Circle
+        position: absolute;
+        color: #005f87;
+        background-color: transparent !important;
+        font-weight: 900;
+        font-size: 12px;    
+        top: 1px;
+        left: 3px;
+    }
+
+    input:checked:after{
+        outline:none;
+        animation: none;
+        content: "";
+        color: black;
+        border: none;
+        
+    }
+
+    input:hover:after{
+        outline:none;
+        animation: none;
+        content: "";
+        border: none;
+    }
+
+}
+
+.exfn-form-input-required {
+    label:before {
+        content:"*";
+        color: #005f87;
+        font: normal normal bold 24px/32px Segoe UI;
+    }
+}
+
+.exfn-sidePanel .form-group {
+    margin: 8px;
+    font: normal normal 600 12px/16px Segoe UI;
+    letter-spacing: 0px;
+    color: #1E1E1E;
+    opacity: 1;
+    margin-bottom: 16px;
+
+    >input[type="text"],
+    >textarea,
+    >select,
+    >.exfn-select {
+        width: 100%;
+        height: 32px;
+        font: normal normal 400 12px/16px Segoe UI;
+        background: #FFFFFF 0% 0% no-repeat padding-box;
+        border: 1px solid #8C8C8C;
+        border-radius: 2px;
+        letter-spacing: normal;
+        opacity: 1;
+        line-height: 1.32;
+    }
+
+    >input[type="text"],
+    >textarea,
+    >select {
+        padding: 8px;
+        &:disabled {
+            background-color: #f0f0f0;
+        }
+    }
+    >.exfn-select.disabled{
+       background-color: #f0f0f0; 
+    }
+
+    label {
+        height: 16px;
+        /* UI Properties */
+        text-align: left;
+        font: normal normal 600 12px/16px Segoe UI;
+        letter-spacing: 0px;
+        color: #1E1E1E;
+        opacity: 1;
+        margin-bottom: 4px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    &.exfn-form-input-required label:before,
+    &.required label:before {
+        content: "*";
+        color: #005f87;
+        font: normal normal bold 24px/16px Segoe UI;
+        padding-top: 8px;
+        padding-right: 2px;
+    }
+
+    &.has-error {
+        display: flex;
+        flex-direction: column-reverse;
+
+        &:before {
+            font-size: 16px;
+            height: 16px;
+            right: 8px;
+            top: calc(50% + 12px);
+        }
+        &:has(.exfn-select):before {
+            right: 32px;
+        }
+        label,
+        label:before {
+            display: none;
+        }
+
+        >input[type="text"],
+        >textarea, 
+        >.exfn-select {
+            background: #DC00001A 0% 0% no-repeat padding-box;
+            border: 1px solid #DC0000;
+            border-radius: 2px;
+        }
+
+        >input[type="text"],
+        >textarea {
+            padding-right: 24px;
+        }
+        >.exfn-select .exfn-select-value {
+            padding-right: 24px;
+        }
+        
+        .alert {
+            @include reset;
+            top: 0px;
+            color: red;
+            max-height: 32px;
+            padding-left: 12px;
+            text-align: left;
+            margin-bottom: 4px;
+            @include show-ellipses-after-rows(1);
+        }
+
+        .alert:before {
+            @include reset;
+            
+            content: "*";
+            left: 0;
+            position: absolute;
+            font-size: 24px;
+            height: 16px;
+            width: min-content;
+            top: 4px;
+        }
+
+        .alert:after {
+            content: none;
+        }
+    }
+}

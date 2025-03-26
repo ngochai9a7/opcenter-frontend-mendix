@@ -1,0 +1,67 @@
+@import '../../../../theme/web/custom-variables';
+
+.exfn-tabs, .tab-container {
+    padding: 0;
+    .mx-tabcontainer-tabs {
+        ul {
+            text-align: left;
+            font: normal normal 600 14px/20px Segoe UI;
+            letter-spacing: 0px;
+            color: #0F789B;
+            opacity: 1;
+        }
+        li {
+            font-weight: 600;
+            padding: 0 0 0 16px;
+            a {
+                padding: 8px 0 8px 2px;
+                border: 2px solid transparent;
+            }
+        }
+        li a {
+            transition: border-color 0.5s ease-in-out;
+        }
+        li.active a {
+            color: #0F789B;
+            border-bottom: 2px solid #0F789B;
+        }
+        li a:hover {
+            border-bottom: transparent;
+            color: #0F789B;
+            background-color: #fff;
+        }
+        li a:focus {
+            border: 2px solid #0F789B;
+            background-color: #fff;
+            // animation-name : focus-border;
+            // animation-duration: 1s;
+            // animation-timing-function: linear;
+            //  animation-iteration-count: 1;
+        }
+        // @keyframes focus-border {
+        // 0% {
+        //     border-color: transparent;
+        // }
+        // 50% {
+        //     border-color: #0F789B;
+        // }
+        // 100% {
+        //     border-color: transparent;
+        // }
+        
+    }
+    .table-content {
+        width: 100%;
+    }
+    .mx-tabcontainer-content {
+        margin-top: 6px;
+    }
+    .mx-groupbox-body {
+        text-align: left;
+        .form-group {
+            label {
+                text-align: left;
+            }
+        }
+    }
+}

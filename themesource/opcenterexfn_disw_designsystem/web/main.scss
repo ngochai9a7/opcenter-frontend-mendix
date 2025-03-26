@@ -1,0 +1,36 @@
+@import "_loginpage";
+@import "../web/common";
+//-----------------------------Layouts---------------------------------
+@import "../web/_layouts/layouts";
+@import "../web/widgets/buttons";
+@import "../web/widgets/popups";
+@import "../web/widgets/inputs";
+@import "../web/widgets/command-bar";
+@import "../web/widgets/data-grid";
+@import "../web/widgets/tab";
+@import "../web/widgets/side-panel";
+@import "../web/widgets/navigation";
+
+//-----------------------------Building Blocks---------------------------------
+@import "../web/buildingblocks/headerbar/headerbar";
+@import "../web/buildingblocks/tile/tile";
+@import "../web/buildingblocks/nesteddatacard/_nesteddatacard";
+@import "../web/buildingblocks/tag/tag";
+@import "../web/buildingblocks/commandBar/commandBar";
+@import "../web/buildingblocks/contextualMenu/contextualMenu";
+@import "../web/buildingblocks/inputValidation/input-validation";
+//-----------------------------Document Viewer---------------------------------
+@import 'components/documentViewer/document-viewer.scss';
+//-----------------------------Work Instruction--------------------------------
+@import "components/workInstruction/work-instruction.scss";
+//-----------------------------Quality Inspection--------------------------------
+@import "components/qualityInspection/quality-inspection.scss";
+
+
+.rotate-360 {
+    animation: spin 1s linear infinite;
+    
+    &.centered{
+        margin: auto;
+    }
+}

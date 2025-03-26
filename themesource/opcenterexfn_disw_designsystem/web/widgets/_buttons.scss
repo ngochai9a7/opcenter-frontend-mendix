@@ -1,0 +1,38 @@
+@import '../../../../theme/web/custom-variables';
+
+//for Standard button after the click, the background color should return white
+// .btn:focus,
+// .btn-default:focus,
+// .mx-button:focus, 
+ .btn:active,  .btn-default:active, .mx-button:active {
+    background-color: transparent !important;
+}
+
+.icon-button {
+    height: 32px;
+    width: 32px;
+    margin: 0px 5px 0px 0px !important;
+    padding: 0px !important;
+
+    img {
+        width: 24px;
+        height: 24px;
+        margin-bottom: 2px;
+        filter: invert(49%) sepia(97%) saturate(350%) hue-rotate(150deg) brightness(86%) contrast(85%);
+    }
+}
+
+.icon-button:nth-last-child {
+    margin-right: 0px !important;
+}
+
+/* BUTTONS */
+.btn .glyphicon, 
+.btn-default .glyphicon, 
+.mx-button .glyphicon {
+    margin: 0;
+}
+
+.btn, .btn-default, .mx-button {
+    padding: 6px 12px;
+}

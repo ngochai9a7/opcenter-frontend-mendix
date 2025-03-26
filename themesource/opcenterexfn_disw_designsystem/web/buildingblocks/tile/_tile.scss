@@ -1,0 +1,157 @@
+/* ==========================================================================
+   Tile
+
+   Default settings for Tile
+========================================================================== */
+.exfn-tile-icon-container {
+    vertical-align: middle;
+}
+
+.show-ellipses {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+
+    .mx-text {
+        white-space: nowrap;
+    }
+}
+
+.tile-indicators {
+    height: 32px ;
+    margin-top: 5px;
+}
+.exfn-tile-icon { 
+    width: 48px;
+    height: 48px;
+    margin-left: auto;
+    margin-right: auto;
+
+    img {
+        min-height: 48px ;    
+        min-width: 48px;  
+    }  
+}
+
+.widget-gallery-item.widget-gallery-clickable {
+    background-color: $exfn-tile-background-color;
+    color: #1e1e1e;
+    &:hover {
+        background-color: $exfn-tile-hover-background-color;
+    }
+    &.widget-gallery-selected {
+        background-color: $exfn-tile-selected-background-color;
+    }
+    &.widget-gallery-selected:hover {
+        background-color: $exfn-tile-hover-on-selection-background-color;
+    }
+}
+
+.widget-gallery:not(.widget-gallery-disable-selected-items-highlight) .widget-gallery-item.widget-gallery-clickable.widget-gallery-selected {
+    background-color: $exfn-tile-selected-background-color;
+    &:hover {
+        background-color: $exfn-tile-hover-on-selection-background-color;
+    }
+}
+
+.widget-gallery .widget-gallery-item:not(.widget-gallery-selected) .exfn-tile-container {
+    background-color: $exfn-tile-background-color;
+    &.selected {
+        color: #1e1e1e;
+        background-color: $exfn-tile-selected-background-color;
+    }
+    &:hover {
+        color: #1e1e1e;
+        background-color: $exfn-tile-hover-background-color;
+    }
+}
+
+.exfn-tile-container {
+    width: 328px;
+    padding: 16px 16px 16px 16px;
+    //background-color: $exfn-tile-background-color;
+    overflow: hidden;
+
+    
+    &.selected {
+        color: #1e1e1e;
+        background-color: $exfn-tile-selected-background-color;
+    }
+    &.selected:hover {
+        background-color: $exfn-tile-hover-on-selection-background-color;
+    }
+    .exfn-title-container {
+        width: 210px;
+        
+        > div {
+            width: 210px;
+        }
+    }   
+    .tile-properties {
+        width: 240px;
+    }
+}
+
+
+.exfn-tile-buttons img {
+    height: 24px;    
+    width: 24px;    
+}
+
+.mx-table { 
+    &.tableHeader {
+        background-color: #e6e6e6;
+        color: #464646;
+
+        td {
+            padding-right: 5px !important;
+            padding-left: 5px !important;
+        }
+
+    }
+    
+    > tbody {
+        > tr.tableHeader { 
+            background-color: #e6e6e6;
+            color: #464646;
+
+            > td {
+                padding: 8px 8px 8px 8px !important;
+            }
+        }
+    }
+
+    &.noPadding {
+        > tbody {
+            > tr { 
+                padding: 0 !important;
+                margin: 0 !important;
+
+                > td {
+                    padding: 0 !important;
+                    margin: 0 !important;
+                }
+            }
+
+            > tr.tableHeader { 
+
+                > td {
+                    padding: 8px 8px 8px 8px !important;
+                    margin: 0 !important;
+                }
+            }
+        }
+    }
+
+    &.noBorders {
+        border-style: hidden !important;
+        
+        > tbody {
+            > tr { 
+                > td {
+                    border-style: hidden !important;
+                }
+            }
+        }
+    }
+}

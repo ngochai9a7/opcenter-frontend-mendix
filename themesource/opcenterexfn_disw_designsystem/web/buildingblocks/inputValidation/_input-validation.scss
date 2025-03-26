@@ -1,0 +1,40 @@
+//Assigned it to a LayoutGrid with two row
+.exfn-input-validation-grid {
+
+    //------------------- OVERWRITES ---------------------
+    .row{
+        height: 32px!important;
+    }
+
+    //----------------------------------------------------
+
+    padding-bottom: 24px;
+
+    /*Assign it to the first row of the exfn-input-validation-grid
+    as dynamic class that have the h6 label and the input to validate*/
+    .fields-row {
+        input {
+            border: 1px solid #dc0000;
+            background-color: #fbe5e5;
+            border-radius: 2px;
+        }
+    }
+    //Assign it to the second row of the exfn-input-validation
+    .message-row{
+        //Automatically assigned to the error message written in the message-row
+        h6 {
+                color: #dc0000;
+                font-weight: 500;
+                font-size: 12px;
+                display: flex;
+                position: absolute;
+                top: 16px;
+        }
+        //Automatically assigned to every image placed in the message-row
+        img {
+            position: absolute;
+            top: -9px;
+            right: 24px;
+        }
+    }
+}

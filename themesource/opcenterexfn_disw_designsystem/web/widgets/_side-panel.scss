@@ -1,0 +1,110 @@
+@import '../../../../theme/web/custom-variables';
+
+.exfn-sidePanel {
+    &.modal-dialog .mx-placeholder > .mx-dataview > .mx-dataview-content {
+        padding: 16px;
+    }
+    &.exds-multi-gallery-sidePanel.modal-dialog .mx-placeholder > .mx-dataview > .mx-dataview-content {
+        overflow: auto;
+    }
+    .widget-gallery .widget-gallery-items {
+        padding-top: 5px;
+    }
+    .mx-dataview-controls {
+        button {
+            height: 32px;
+            width: 80px;
+            padding: 3px;
+            font-size: $exfn-medium-font-size;
+        }
+    }
+    .title-container {
+        padding: 0;
+        h4, .h4, h5, .h5, h6, .h6, label {
+            font-size: $exfn-medium-font-size;
+        }
+    }    
+    .form-group.no-columns select.form-control {
+        min-height: 32px;
+        height: 32px;
+        font-size: $exfn-normal-font-size;
+        padding: 0 8px;  
+        option {
+            padding: 8px;
+        }
+    }
+}
+
+.exfn-sidePanel .mx-dataview-controls .btn {
+    align-items: center;
+    background-color: #FFFFFF;
+    border-color: #005F87;
+    border-radius: 2px;
+    border-style: solid;
+    border-width: 1px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    color: #005F87;
+    display: flex;
+    font-size: 12px;
+    font-weight: 600;
+    min-height: 24px;
+    justify-content: center;
+    padding: 4px 8px;
+    transition: all 0.1s ease-in-out;
+
+    &.btn-primary {
+        background-color: #005F87;
+        border-color: #003951;
+        color: #FFFFFF;
+    }
+
+    &.btn-primary:not(.disabled):hover {
+        box-shadow: 0 3px 6px 0 rgba(0, 0, 0, 0.3);
+        background-color: #004C6C;
+    }
+
+    &.btn-primary:not(.disabled):active {
+        background-color: #003951 !important;
+    }
+
+    &:not(.disabled):hover {
+        box-shadow: 0 3px 6px 0 rgba(0, 0, 0, 0.3);
+        background-color: #D9E7ED;
+    }
+
+    &:not(.disabled):active {
+        box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+        outline: transparent;
+        background-color: #BFD7E1;
+    }
+
+    &:not(.disabled):focus {
+        outline: 2px solid #3296B9;
+        outline-offset: 2px;
+    }
+
+    &.disabled {
+        background-color: rgba(0, 0, 0, 0.10);
+        border-color: rgba(0, 0, 0, 0.33);
+        box-shadow: none;
+        color: rgba(0, 0, 0, 0.57);
+    }
+}
+
+.exfn-sidePanel .modal-footer,
+.mx-dataview-controls {
+    background-color: #FFFFFF;
+}
+
+.exfn-sidePanel {
+    .mx-dataview:first-of-type {
+        height: 100%;
+        .mx-dataview-content {
+            height: calc(100% - 65px);
+            overflow-y: auto;
+        }
+        .mx-dataview-controls {
+            height: 65px;
+        }
+    }
+}

@@ -1,0 +1,20 @@
+
+.region-sidebar .mx-navbar .mx-navbar-submenu {
+    .mx-navbar-subitem a, 
+    .mx-navbar-subitem.open a {
+        text-decoration: none;
+        color: #AAE6F5;
+        background-color: transparent;
+        text-wrap: wrap;
+
+        &:hover, &:active, &:focus {
+            color: #AAE6F5;
+            background-color: #004C6C;
+        }
+    }
+
+    .mx-navbar-subitem.active a {
+        color: #AAE6F5;
+        background-color: #004C6C;
+    }
+}

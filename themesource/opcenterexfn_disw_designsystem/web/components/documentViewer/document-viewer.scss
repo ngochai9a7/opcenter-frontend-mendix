@@ -1,0 +1,167 @@
+
+.exfn-document-viewer {
+    .selected-document {
+        background-color: #a3d0dc;
+    }
+
+    .html-iframe {
+        background-color: white;
+    }
+
+    .listview-horizontal {
+        ul {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            li {
+                color: #333333;
+                float: left;
+                padding: 5px;
+            }
+        }
+    }
+
+    .button {
+        align-items: center;
+        background-color: var(--color-button-base-background);
+        border-color: var(--color-button-base);
+        border-radius: 2px;
+        border-style: solid;
+        border-width: 1px;
+        box-shadow: var(--box-shadow-base);
+        color: var(--color-button-base);
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        min-height: 24px;
+        justify-content: center;
+        padding: 4px;
+    }
+
+    .mx-listview li.selected {
+        text-decoration-line: underline;
+        text-underline-position: under;
+        text-decoration-style: solid ;   
+    text-decoration-color: #a3d0dc; 
+    background-color: #fff; 
+    }
+
+    .mx-listview li {
+        border-style: none;
+        background-color: #fff;
+    }
+
+    .mx-listview li:last-child {
+        border-bottom: none;
+    }
+    .mx-dataview-content{
+        height: 100%;
+    }
+
+    [class*="mx-text mx-name"] {
+        font-size: 9pt;
+    }
+
+    [class*="swiper-slide"] {
+        width: 20px !important;
+        margin-left: 10px;
+    }
+
+    .app-title {
+        color: #fff;
+    }
+
+    .mx-dataview-content {
+        height: 100%;
+        width: 100%;
+        .mx-dataview{
+            height:100%;
+            width: 100%;
+        }
+    }
+    .mx-name-container1 {
+        height: 40px;
+        .mx-layoutgrid-fluid{
+            height: 100%;
+        }
+        .row{
+            width:100%;
+            margin: 0px;
+        }
+    }
+    .doc-content {
+        height: Calc(100% - 115px) !important;
+        width: 100%;
+        .mx-dataview-content {
+            display: flex;
+            width: 100%;
+            img {
+                height: auto !important;
+                max-height: 100%;
+                width: auto;
+                justify-content: center;
+                align-items: center;
+            }
+            .svg-container > img {
+                 width: 100%;
+            }
+        }
+    }
+    .listview-horizontal ul {
+        margin-top: 0;
+        overflow: visible;
+    }
+
+    .document-viewer-header {
+        button img{
+            height: 24px;
+        }
+    }
+
+    .document-download {
+        img{
+            height: 24px;
+        }
+    }
+
+    .document-list {  
+        li.mx-listview-empty {
+            display: none;
+        }
+        .document-data {
+            padding-top: 6px;
+        }
+        .document-icon-column {
+            padding: 0px;
+        }
+    }
+
+    .txt-icon {
+        content: url("./img/OpcenterEXFN_DISW_DesignSystem$Icons_SVG$typeTxt48.svg");
+    }
+
+    .pdf-icon {
+        content: url("./img/OpcenterEXFN_DISW_DesignSystem$Icons_SVG$typePdf48.svg");
+    }
+
+    .svg-icon {
+        content: url("./img/OpcenterEXFN_DISW_DesignSystem$Icons_SVG$typeSvg48.svg");
+    }
+
+    .jpg-icon {
+        content: url("./img/OpcenterEXFN_DISW_DesignSystem$Icons_SVG$typeJpg48.svg");
+    }
+
+    .png-icon {
+        content: url("./img/OpcenterEXFN_DISW_DesignSystem$Icons_SVG$typePng48.svg");
+    }
+
+    .mp4-icon {
+        content: url("./img/OpcenterEXFN_DISW_DesignSystem$Icons_SVG$typeMp448.svg");
+    }
+
+    .html-icon {
+        content: url("./img/OpcenterEXFN_DISW_DesignSystem$Icons_SVG$typeHtml48.svg");
+    }
+}

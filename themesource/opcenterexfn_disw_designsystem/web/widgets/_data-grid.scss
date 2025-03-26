@@ -1,0 +1,154 @@
+@import "../common";
+@import '../../../../theme/web/custom-variables';
+
+.exfn-data-grid,
+.single-selection-exfn-data-grid,
+.horizontal-exfn-data-grid {
+    @include normal-font;
+    height: calc(100vh - 48px);
+    margin-top: 4px;
+    padding-left: 16px;
+    padding-right:16px;
+
+    .table {
+        border: none;
+        margin-bottom: 0;
+        // height: 100%;
+    }
+
+    .table-content {
+        border: 1px solid #dcdcdc;
+        border-left: none;
+        border-right: none;
+        //width: calc(100% - 50px);
+    }
+
+    .table-content.infinite-loading {
+        max-height: calc(100vh - 115px) !important;
+    }
+    .widget-datagrid-grid-body.table-content {
+        grid-template-rows: max-content;
+        grid-auto-rows: 32px;
+    }
+
+    .table .table-content .th {
+        input {
+            height: 32px;
+        }
+        .filter-container {
+            .filter-selector-content {
+                button {
+                    height: 32px;
+                    padding: 4px 8px;
+                }
+            }
+            button.btn-default {
+                height: 32px;
+            }
+        }
+    }
+
+    div.th[role="columnheader"] {
+        padding-right: 0px;
+    }
+
+    .table .th .column-header span {
+        text-wrap: nowrap;
+    }
+
+    .th {
+        @include bold-font;
+        background-color: rgb(230, 230, 230);
+
+        .column-container {
+            .column-header {
+                height: 32px;
+                padding: 4px 2px;
+            }
+
+            .filter {
+                height: 40px;
+            }
+        }
+
+        &.column-selector {
+            padding: 8px 10px;
+        }
+    }
+
+    .td {
+        padding: 12px;
+    }
+
+    .tr:hover .td {
+        background-color: #daecf0;
+        color: #1e1e1e;
+    }
+
+    .tr-selected {
+        background-color: #cde6eb;
+        color: #1e1e1e;
+    }
+
+    &.widget-datagrid.widget-datagrid-selection-method-click .tr.tr-selected .td {
+        background-color: #cde6eb;
+        color: #1e1e1e;
+    }
+
+    .table .column-selector-button:hover {
+        color: #005f87;
+    }
+
+    .td-custom-content {
+        width: 100%;
+        display: flex;
+        align-items: center;
+
+        span {
+            width: calc(100% - 36px);
+            overflow-x: clip;
+            text-overflow: ellipsis;
+            text-wrap: nowrap;
+        }
+
+        .mx-link {
+            padding: 4px 0px 4px 12px;
+        }
+
+        img {
+            height: 24px;
+        }
+    }
+
+    .mx-checkbox input[type=checkbox]:checked {
+        z-index: unset;
+    }
+}
+
+.exfn-data-grid {
+    .infinite-loading .table-content{
+        height: calc(100vh - (48px + 42px + 16px)) !important;
+    }
+}
+
+.exfn-tabs {
+    .exfn-data-grid {
+        padding: 0;
+
+        .widget-datagrid-content.infinite-loading .widget-datagrid-grid-body.table-content {
+            max-height: calc(100vh - 150px) !important;
+        }
+    }
+}
+
+.mx-scrollcontainer-fixed>.mx-scrollcontainer-middle>.mx-scrollcontainer-wrapper,
+.mx-scrollcontainer-fixed>.mx-scrollcontainer-left>.mx-scrollcontainer-wrapper,
+.mx-scrollcontainer-fixed>.mx-scrollcontainer-center>.mx-scrollcontainer-wrapper,
+.mx-scrollcontainer-fixed>.mx-scrollcontainer-right>.mx-scrollcontainer-wrapper {
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.widget-gallery-empty .empty-placeholder {
+    padding: 0 16px;
+}
